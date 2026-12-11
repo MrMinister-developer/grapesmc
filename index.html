@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#08090d">
+<meta name="description" content="GrapesMC — PvP and Lifesteal Minecraft server. Join the fight.">
+<title>GrapesMC | Enter the Arena</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#08090d;--panel:#11131b;--muted:#9ba2b4;--white:#f5f7ff;--red:#ff3158;--orange:#ff7a35;--line:rgba(255,255,255,.1)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Rajdhani,Arial,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(ellipse at 15% 15%,rgba(255,49,88,.16),transparent 35%),radial-gradient(ellipse at 85% 65%,rgba(255,122,53,.12),transparent 32%),linear-gradient(135deg,#08090d,#0b0d14 55%,#090a0f)}
+body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.18;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(to bottom,black,transparent 85%)}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+nav{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.brand{font:900 21px Orbitron;letter-spacing:1px}.brand span{color:var(--red)}.navlinks{display:flex;gap:30px;color:#c3c7d2;font-weight:700;font-size:18px}.navlinks a:hover{color:var(--red)}
+.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:1px solid rgba(255,255,255,.18);padding:12px 20px;border-radius:8px;font:800 14px Orbitron;letter-spacing:.5px;transition:.25s;cursor:pointer}
+.nav-cta{background:rgba(255,49,88,.12);border-color:rgba(255,49,88,.45)}.nav-cta:hover,.btn:hover{transform:translateY(-3px);box-shadow:0 12px 35px rgba(255,49,88,.22)}
+.hero{min-height:690px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:30px;padding:65px 0 85px;position:relative}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;color:#ff8b9f;font:700 12px Orbitron;letter-spacing:2px;text-transform:uppercase;border:1px solid rgba(255,49,88,.3);background:rgba(255,49,88,.08);padding:9px 13px;border-radius:99px}
+.pulse{width:7px;height:7px;background:#ff3158;border-radius:50%;box-shadow:0 0 12px #ff3158;animation:pulse 1.4s infinite}@keyframes pulse{50%{opacity:.35;transform:scale(.7)}}
+h1{font:900 clamp(48px,7vw,88px)/.98 Orbitron;margin:25px 0 20px;letter-spacing:-4px;text-transform:uppercase}h1 .hot{color:var(--red);text-shadow:0 0 32px rgba(255,49,88,.4)}.hero p{font-size:22px;color:#aeb4c4;max-width:540px;line-height:1.35;margin:0 0 30px}
+.actions{display:flex;flex-wrap:wrap;gap:13px}.btn.primary{background:linear-gradient(110deg,#ff3158,#ff713d);border:0;color:white;box-shadow:0 10px 35px rgba(255,49,88,.2)}.btn.discord{background:#5865f2;border:0;color:white}.btn svg{width:18px;height:18px;fill:currentColor}
+.hero-art{height:480px;position:relative;display:grid;place-items:center}.ring{position:absolute;width:min(430px,90%);aspect-ratio:1;border:1px solid rgba(255,49,88,.35);border-radius:50%;box-shadow:0 0 70px rgba(255,49,88,.08),inset 0 0 70px rgba(255,49,88,.05);animation:spin 28s linear infinite}.ring:before,.ring:after{content:"";position:absolute;inset:22px;border:1px dashed rgba(255,255,255,.17);border-radius:50%}.ring:after{inset:60px;border-color:rgba(255,122,53,.35)}@keyframes spin{to{transform:rotate(360deg)}}
+.emblem{width:260px;height:300px;display:grid;place-items:center;clip-path:polygon(50% 0,94% 18%,86% 76%,50% 100%,14% 76%,6% 18%);background:linear-gradient(145deg,#ff758b,#ff3158 48%,#8f102e);filter:drop-shadow(0 0 45px rgba(255,49,88,.5));position:relative}.emblem:before{content:"";position:absolute;inset:8px;clip-path:inherit;background:linear-gradient(145deg,#1b1d27,#090a0f)}.emblem b{z-index:1;font:900 110px Orbitron;color:#ff4668;text-shadow:0 0 30px rgba(255,49,88,.7)}
+.float-tag{position:absolute;background:#141722;border:1px solid var(--line);padding:12px 16px;border-radius:10px;font:700 12px Orbitron;box-shadow:0 15px 35px #0008}.tag1{top:65px;right:0}.tag2{bottom:60px;left:0;color:#ff9b72}
+.ip-card{background:linear-gradient(120deg,rgba(255,49,88,.13),rgba(255,122,53,.05));border:1px solid rgba(255,90,110,.3);border-radius:14px;padding:22px 25px;display:flex;align-items:center;justify-content:space-between;gap:20px;margin-top:-25px;position:relative;box-shadow:0 18px 55px #0005}
+.ip-label{color:#ff879b;font:700 11px Orbitron;letter-spacing:2px}.ip-address{font:800 clamp(18px,3vw,27px) Orbitron;letter-spacing:1px;margin-top:8px;word-break:break-word}.copy{background:var(--red);color:white;border:0;border-radius:8px;padding:13px 18px;font:800 12px Orbitron;cursor:pointer;white-space:nowrap}.copy:hover{filter:brightness(1.12)}
+section{padding:100px 0}.section-kicker{font:700 12px Orbitron;color:var(--red);letter-spacing:3px;text-transform:uppercase}.section-title{font:900 clamp(30px,4vw,48px) Orbitron;margin:12px 0 15px}.section-sub{color:var(--muted);font-size:20px;margin:0;max-width:650px}
+.mode-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:38px}.mode{padding:30px;border-radius:15px;border:1px solid var(--line);background:linear-gradient(145deg,#151823,#0d0f16);min-height:220px;position:relative;overflow:hidden;transition:.3s}.mode:hover{transform:translateY(-6px);border-color:rgba(255,49,88,.5)}.mode:after{content:attr(data-num);position:absolute;right:18px;bottom:-32px;font:900 130px Orbitron;color:rgba(255,255,255,.035)}.mode-icon{font-size:35px}.mode h3{font:800 23px Orbitron;margin:18px 0 9px}.mode p{color:var(--muted);font-size:18px;margin:0;max-width:420px}
+.join{background:linear-gradient(120deg,rgba(255,49,88,.13),rgba(255,122,53,.07));border:1px solid rgba(255,49,88,.24);border-radius:18px;padding:55px 30px;text-align:center}.join h2{font:900 clamp(30px,5vw,52px) Orbitron;margin:0 0 14px}.join p{color:#b7bdca;font-size:20px;margin:0 auto 26px}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:35px}.person{padding:25px;background:#11141d;border:1px solid var(--line);border-radius:13px}.person small{font:700 11px Orbitron;letter-spacing:2px;color:var(--red)}.person h3{font:800 25px Orbitron;margin:10px 0 0}
+footer{border-top:1px solid var(--line);padding:28px 0;color:#777f91;font-size:16px}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.footer-inner b{font-family:Orbitron;color:#e5e7ef;font-size:13px}
+.toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,20px);opacity:0;background:#171b27;border:1px solid rgba(255,49,88,.4);padding:12px 18px;border-radius:9px;font-weight:700;transition:.25s;z-index:5}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:800px){.navlinks{display:none}.hero{grid-template-columns:1fr;padding-top:55px;min-height:auto}.hero-art{height:370px;grid-row:1}.emblem{width:210px;height:245px}.emblem b{font-size:90px}.ring{width:330px}.hero-copy{text-align:center}.hero-copy p{margin-left:auto;margin-right:auto}.actions{justify-content:center}.ip-card{margin-top:15px}.mode-grid,.about-grid{grid-template-columns:1fr}section{padding:75px 0}}
+@media(max-width:480px){.wrap{width:min(100% - 28px,1160px)}nav{height:70px}.brand{font-size:17px}.nav-cta{padding:10px 12px;font-size:10px}.hero-art{height:315px}.ring{width:285px}.emblem{width:175px;height:210px}.emblem b{font-size:75px}.float-tag{font-size:9px;padding:9px}.tag1{top:32px}.tag2{bottom:32px}.ip-card{align-items:flex-start;flex-direction:column}.copy{width:100%}h1{letter-spacing:-2px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav>
+  <a class="brand" href="#">GRAPES<span>MC</span></a>
+  <div class="navlinks"><a href="#modes">Game Modes</a><a href="#join">How to Join</a><a href="#about">About</a></div>
+  <a class="nav-cta" href="https://discord.gg/ZAQzHdbkwN" target="_blank" rel="noopener">JOIN DISCORD ↗</a>
+</nav>
+<main>
+<section class="hero">
+  <div class="hero-copy">
+    <div class="eyebrow"><i class="pulse"></i> THE BATTLE STARTS HERE</div>
+    <h1>RULE THE<br><span class="hot">ARENA.</span></h1>
+    <p>Gear up, fight hard, and make your name legendary. Jump into the action on GrapesMC — where every heart matters.</p>
+    <div class="actions">
+      <a class="btn primary" href="#join">⚔ PLAY NOW</a>
+      <a class="btn discord" href="https://discord.gg/ZAQzHdbkwN" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M19.7 5.3A18.6 18.6 0 0 0 15.1 4l-.6 1.2a17 17 0 0 0-5 0L8.9 4a18.6 18.6 0 0 0-4.6 1.3C1.4 9.6.6 13.8 1 18c1.9 1.4 3.8 2.2 5.7 2.7l1.2-2a12 12 0 0 1-1.9-.9l.5-.4c3.7 1.7 7.7 1.7 11.3 0l.5.4a12 12 0 0 1-1.9.9l1.2 2c1.9-.5 3.8-1.3 5.7-2.7.5-4.9-.8-9.1-3.6-12.7ZM8.6 15.5c-1.1 0-2-1-2-2.2s.9-2.2 2-2.2 2 1 2 2.2-.9 2.2-2 2.2Zm6.8 0c-1.1 0-2-1-2-2.2s.9-2.2 2-2.2 2 1 2 2.2-.9 2.2-2 2.2Z"/></svg> DISCORD</a>
+    </div>
+  </div>
+  <div class="hero-art"><div class="ring"></div><div class="emblem"><b>L</b></div><div class="float-tag tag1">✦ NO FEAR. NO MERCY.</div><div class="float-tag tag2">♥ EVERY HEART COUNTS</div></div>
+</section>
+<div class="ip-card">
+  <div><div class="ip-label">✦ OFFICIAL SERVER IP</div><div class="ip-address">play.grapesmc.bond</div></div>
+  <button class="copy" id="copyIp">COPY IP ↗</button>
+</div>
+<section id="modes">
+  <div class="section-kicker">CHOOSE YOUR FIGHT</div><h2 class="section-title">ENTER THE GAME</h2><p class="section-sub">Two ways to prove yourself. One server. Endless battles.</p>
+  <div class="mode-grid">
+    <article class="mode" data-num="01"><div class="mode-icon">⚔️</div><h3>PVP ARENA</h3><p>Sharpen your skills, challenge other players, and show everyone who owns the battlefield.</p></article>
+    <article class="mode" data-num="02"><div class="mode-icon">❤️</div><h3>LIFESTEAL</h3><p>Every fight is high-stakes. Win hearts, survive the chaos, and build your power.</p></article>
+  </div>
+</section>
+<section id="join">
+  <div class="join"><div class="section-kicker">YOUR NEXT ADVENTURE AWAITS</div><h2>READY TO FIGHT?</h2><p>Copy the server IP, open Minecraft, add a server, and jump into GrapesMC.</p><button class="btn primary" id="copyIp2">COPY SERVER IP ↗</button> <a class="btn discord" href="https://discord.gg/ZAQzHdbkwN" target="_blank" rel="noopener">JOIN OUR DISCORD</a></div>
+</section>
+<section id="about">
+  <div class="section-kicker">THE PEOPLE BEHIND THE SERVER</div><h2 class="section-title">ABOUT GRAPESPVP</h2><p class="section-sub">Built for players who love competition, clutch moments, and unforgettable fights.</p>
+  <div class="about-grid">
+    <div class="person"><small>DEVELOPER</small><h3>ImLesterr_Lol</h3></div>
+    <div class="person"><small>OWNER</small><h3>Devesh</h3></div>
+  </div>
+</section>
+</main>
+<footer><div class="footer-inner"><b>GRAPES<span style="color:#ff3158">MC</span></b><span>© 2026 GrapesMC. Fight fair. Fight hard.</span><a href="https://discord.gg/ZAQzHdbkwN" target="_blank" rel="noopener">Discord ↗</a></div></footer>
+</div>
+<div class="toast" id="toast">SERVER IP COPIED!</div>
+<script>
+const ip='play.grapesmc.bond';
+const toast=document.getElementById('toast');
+async function copyIP(){try{await navigator.clipboard.writeText(ip);toast.textContent='SERVER IP COPIED!';}catch(e){toast.textContent='IP: '+ip;}toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),2200)}
+document.getElementById('copyIp').addEventListener('click',copyIP);
+document.getElementById('copyIp2').addEventListener('click',copyIP);
+</script>
+</body>
+</html>
